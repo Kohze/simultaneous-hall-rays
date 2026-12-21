@@ -1,0 +1,51 @@
+{
+  "id": "Simultaneous-Hall",
+  "title": "Simultaneous Hall rays for weighted lattice sums",
+  "authors": [
+    {
+      "given_name": "Robin",
+      "family_name": "Gounder",
+      "affiliations": [
+        "Vaionex Corporation"
+      ],
+      "correspondence": "robin@vaionex.com"
+    },
+    {
+      "given_name": "Samuel",
+      "family_name": "Schmidt",
+      "affiliations": [
+        "Vaionex Corporation",
+        "Cornell University"
+      ]
+    }
+  ],
+  "date": "2026-12-21",
+  "abstract": "At each sufficiently large fixed Lagrange value, a finite family of Gaussian-weighted lattice sums has a joint spectrum governed by coordinatewise maxima of a periodic curve and its translates. Pairwise nonproportional weights give interior, with exact realization of compact subsets and dimension bounds for the corresponding slope sets.",
+  "scope": "The result concerns large Lagrange values and compact subsets of the limiting interior. It leaves the first possible starting point of the ray and the boundary classification open.",
+  "keywords": [
+    "Lagrange spectrum",
+    "continued fractions",
+    "lattice sums",
+    "Hall rays",
+    "Hausdorff dimension"
+  ],
+  "pages": 12,
+  "pdf": {
+    "path": "Simultaneous-Hall.pdf",
+    "sha256": "e6bd5207c52a2c0236714dc697b52a4572cb7421c58a6743ed14c00c5f8936b7",
+    "bytes": 401038
+  },
+  "tex": {
+    "path": "Simultaneous-Hall.tex",
+    "sha256": "7d2cb96000de245f5355775c9671fb78bee048e1af08857ab2cca6dc514c89ad",
+    "bytes": 40928
+  },
+  "pdf_url": "https://github.com/Kohze/simultaneous-hall-rays/releases/download/v1.0.0/Simultaneous-Hall.pdf",
+  "tex_url": "https://github.com/Kohze/simultaneous-hall-rays/releases/download/v1.0.0/Simultaneous-Hall.tex",
+  "source_directory": "https://github.com/Kohze/simultaneous-hall-rays/tree/v1.0.0",
+  "computations": [],
+  "citation": "Simultaneous-Hall.bib",
+  "release": "https://github.com/Kohze/simultaneous-hall-rays/releases/tag/v1.0.0",
+  "version": "v1.0.0",
+  "collection": "https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/tag/transport-papers-2026-12-21"
+}
