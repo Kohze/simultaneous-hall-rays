@@ -19,7 +19,7 @@
       ]
     }
   ],
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "abstract": "At each sufficiently large fixed Lagrange value, a finite family of Gaussian-weighted lattice sums has a joint spectrum governed by coordinatewise maxima of a periodic curve and its translates. Pairwise nonproportional weights give interior, with exact realization of compact subsets and dimension bounds for the corresponding slope sets.",
   "scope": "The result concerns large Lagrange values and compact subsets of the limiting interior. It leaves the first possible starting point of the ray and the boundary classification open.",
   "keywords": [
@@ -32,20 +32,29 @@
   "pages": 12,
   "pdf": {
     "path": "Simultaneous-Hall.pdf",
-    "sha256": "e6bd5207c52a2c0236714dc697b52a4572cb7421c58a6743ed14c00c5f8936b7",
-    "bytes": 401038
+    "sha256": "aec36d5e8a1da13d3cae78af946cfc69a992fcbe068bf3bfb98d01be6eb72f4d",
+    "bytes": 399899
   },
   "tex": {
     "path": "Simultaneous-Hall.tex",
-    "sha256": "7d2cb96000de245f5355775c9671fb78bee048e1af08857ab2cca6dc514c89ad",
-    "bytes": 40928
+    "sha256": "005ede512747c74e64090204023d76691b943ad0e47bc008a8868ec7669e0c7c",
+    "bytes": 40980
   },
-  "pdf_url": "https://github.com/Kohze/simultaneous-hall-rays/releases/download/v1.0.0/Simultaneous-Hall.pdf",
-  "tex_url": "https://github.com/Kohze/simultaneous-hall-rays/releases/download/v1.0.0/Simultaneous-Hall.tex",
-  "source_directory": "https://github.com/Kohze/simultaneous-hall-rays/tree/v1.0.0",
+  "pdf_url": "https://github.com/Kohze/simultaneous-hall-rays/releases/download/v1.0.1/Simultaneous-Hall.pdf",
+  "tex_url": "https://github.com/Kohze/simultaneous-hall-rays/releases/download/v1.0.1/Simultaneous-Hall.tex",
+  "source_directory": "https://github.com/Kohze/simultaneous-hall-rays/tree/v1.0.1",
   "computations": [],
   "citation": "Simultaneous-Hall.bib",
-  "release": "https://github.com/Kohze/simultaneous-hall-rays/releases/tag/v1.0.0",
-  "version": "v1.0.0",
-  "collection": "https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/tag/transport-papers-2026-12-21"
+  "release": "https://github.com/Kohze/simultaneous-hall-rays/releases/tag/v1.0.1",
+  "version": "v1.0.1",
+  "status": "published",
+  "resource_type": "report",
+  "zenodo": "https://zenodo.org/records/25505259",
+  "earlier_edition": {
+    "url": "https://github.com/Kohze/simultaneous-hall-rays/releases/tag/v1.0.0",
+    "pdf_sha256": "e6bd5207c52a2c0236714dc697b52a4572cb7421c58a6743ed14c00c5f8936b7",
+    "tex_sha256": "7d2cb96000de245f5355775c9671fb78bee048e1af08857ab2cca6dc514c89ad",
+    "commit": "f096b6a271139c920f6229db2dd19df48f88f389"
+  },
+  "revision_note": "Published research report. The publication details, citations and archival links have been updated. The mathematical results are unchanged."
 }
